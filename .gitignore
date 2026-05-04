@@ -1,0 +1,12 @@
+# Dependencies
+dashboard/node_modules/
+dashboard/dist/
+
+# Cached PDFs (large binary files — re-downloadable via extract_data.py)
+data/pdfs/
+
+# macOS
+.DS_Store
+
+# Environment
+.env
